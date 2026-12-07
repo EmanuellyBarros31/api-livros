@@ -1,0 +1,27 @@
+C:\Users\ALUNO\Desktop\api livros\bin\Debug\net6.0\appsettings.Development.json
+C:\Users\ALUNO\Desktop\api livros\bin\Debug\net6.0\appsettings.json
+C:\Users\ALUNO\Desktop\api livros\bin\Debug\net6.0\api livros.exe
+C:\Users\ALUNO\Desktop\api livros\bin\Debug\net6.0\api livros.deps.json
+C:\Users\ALUNO\Desktop\api livros\bin\Debug\net6.0\api livros.runtimeconfig.json
+C:\Users\ALUNO\Desktop\api livros\bin\Debug\net6.0\api livros.dll
+C:\Users\ALUNO\Desktop\api livros\bin\Debug\net6.0\api livros.pdb
+C:\Users\ALUNO\Desktop\api livros\bin\Debug\net6.0\Microsoft.OpenApi.dll
+C:\Users\ALUNO\Desktop\api livros\bin\Debug\net6.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\ALUNO\Desktop\api livros\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\ALUNO\Desktop\api livros\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\ALUNO\Desktop\api livros\obj\Debug\net6.0\api livros.csproj.AssemblyReference.cache
+C:\Users\ALUNO\Desktop\api livros\obj\Debug\net6.0\api livros.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ALUNO\Desktop\api livros\obj\Debug\net6.0\api livros.AssemblyInfoInputs.cache
+C:\Users\ALUNO\Desktop\api livros\obj\Debug\net6.0\api livros.AssemblyInfo.cs
+C:\Users\ALUNO\Desktop\api livros\obj\Debug\net6.0\api livros.csproj.CoreCompileInputs.cache
+C:\Users\ALUNO\Desktop\api livros\obj\Debug\net6.0\api livros.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\ALUNO\Desktop\api livros\obj\Debug\net6.0\api livros.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\ALUNO\Desktop\api livros\obj\Debug\net6.0\staticwebassets.build.json
+C:\Users\ALUNO\Desktop\api livros\obj\Debug\net6.0\staticwebassets.development.json
+C:\Users\ALUNO\Desktop\api livros\obj\Debug\net6.0\scopedcss\bundle\api livros.styles.css
+C:\Users\ALUNO\Desktop\api livros\obj\Debug\net6.0\api livros.csproj.CopyComplete
+C:\Users\ALUNO\Desktop\api livros\obj\Debug\net6.0\api livros.dll
+C:\Users\ALUNO\Desktop\api livros\obj\Debug\net6.0\refint\api livros.dll
+C:\Users\ALUNO\Desktop\api livros\obj\Debug\net6.0\api livros.pdb
+C:\Users\ALUNO\Desktop\api livros\obj\Debug\net6.0\api livros.genruntimeconfig.cache
+C:\Users\ALUNO\Desktop\api livros\obj\Debug\net6.0\ref\api livros.dll
