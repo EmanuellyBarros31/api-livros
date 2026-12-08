@@ -28,9 +28,31 @@ app.MapGet("/livros/{id}", (int id) =>
     return Results.Ok(livro);
 });
 
+//POST cadastre um livro
+app.MapPost("/livros",(LivroDados dados) =>
+{
+    var livro = new Livro(proximoId++, dados.Titulo, dados.Autor);
+    livros.Add(livro);
+    return Results.Created($"/livros/{livro.Id}", livro);
+});
 
+//PUT atualizar um livro
+app.MapPut("/livros/{id}", (int id, LivroDados dados) =>
+{
+var indice = livros.FindIndex(l => l.Id == id);
+if (indice == -1) return Results.NotFound();
+livros[indice] = new Livro(id, dados.Titulo, dados.Autor);
+return Results.Ok(livros[indice]);
+});
 
-
+//DELETE remover um livro
+app.MapDelete("/livros/{id}", (int id) =>
+{
+    var livro = livros.FirstOrDefault(l => l.Id == id);
+    if (livro is null) return Results.NotFound();
+    livros.Remove(livro);
+    return Results.NoContent();
+});
 
 
 

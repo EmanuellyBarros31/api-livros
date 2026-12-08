@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "cu7xsj2GzCL2zmlC9/gUu1fp1IIuuRIPiEDdBT5/jfzmaOtd3qx1HSdQMgYYX9+Erf2NsodVBEOXWqZi9EYFog==",
+  "dgSpecHash": "MfNG1rhv3HfzWVjElv8uZOJ8FsM4Jp/hduPyfXYRrDoWX0kEYQKNSP3ve0pkyLDCjHC6QkBnwQBRsredOUYnwQ==",
   "success": true,
-  "projectFilePath": "C:\\Users\\ALUNO\\Desktop\\api livros\\api livros.csproj",
+  "projectFilePath": "C:\\Users\\ALUNO\\Desktop\\api-livros\\api livros.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\ALUNO\\.nuget\\packages\\microsoft.extensions.apidescription.server\\6.0.5\\microsoft.extensions.apidescription.server.6.0.5.nupkg.sha512",
     "C:\\Users\\ALUNO\\.nuget\\packages\\microsoft.openapi\\1.2.3\\microsoft.openapi.1.2.3.nupkg.sha512",
